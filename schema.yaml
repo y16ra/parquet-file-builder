@@ -1,0 +1,12 @@
+name: User
+fields:
+  - name: id
+    type: INT64
+  - name: name
+    type: UTF8
+  - name: email
+    type: UTF8
+  - name: age
+    type: INT32
+  - name: created_at
+    type: TIMESTAMP_MILLIS
